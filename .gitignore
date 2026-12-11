@@ -1,0 +1,11 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+*.apk
+.idea/
+# Backend
+backend/node_modules/
+backend/dist/
+.env
+backend/.env
